@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t">
+<title id="t">Arham Jamshaid, full-stack developer. React and TypeScript, Ruby on Rails and GraphQL, Node.js and PostgreSQL, Claude and OpenAI APIs.</title>
+<style>
+text{font-family:Overpass,"Segoe UI",-apple-system,Helvetica,Arial,sans-serif;font-weight:700}
+.w{fill:none;stroke:#6F859A;stroke-width:3}
+.l{fill:none;stroke:#E6B95F;stroke-width:4;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 12s ease-in-out infinite}
+.b{fill:#24333F;stroke:#6F859A;stroke-width:3;animation:box 12s linear infinite}
+.n{fill:#fff;font-size:22px;animation:ink 12s linear infinite}
+@keyframes draw{0%{stroke-dashoffset:1;opacity:1}5%,22%{stroke-dashoffset:0;opacity:1}25%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes box{0%,4%{fill:#24333F;stroke:#6F859A}6%,22%{fill:#E6B95F;stroke:#E6B95F}25%,100%{fill:#24333F;stroke:#6F859A}}
+@keyframes ink{0%,4%{fill:#fff}6%,22%{fill:#1B2630}25%,100%{fill:#fff}}
+@media (prefers-reduced-motion:reduce){.l,.b,.n{animation:none}}
+</style>
+<defs><pattern id="d" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#42576C"/></pattern></defs>
+<rect width="1200" height="360" rx="16" fill="#2F4256"/><rect width="1200" height="360" rx="16" fill="url(#d)"/>
+<rect x="60" y="112" width="470" height="136" rx="68" fill="#fff"/>
+<text x="295" y="172" text-anchor="middle" font-size="42" fill="#1B2630" style="font-weight:800">Arham Jamshaid</text>
+<text x="295" y="212" text-anchor="middle" font-size="25" fill="#4F5E6B">Full-stack developer</text>
+<path class="w" d="M530 180H650Q665 180 665 165V81Q665 66 680 66H780"/>
+<path class="w" d="M530 180H650Q665 180 665 165V157Q665 142 680 142H780"/>
+<path class="w" d="M530 180H650Q665 180 665 195V203Q665 218 680 218H780"/>
+<path class="w" d="M530 180H650Q665 180 665 195V279Q665 294 680 294H780"/>
+<path class="l" pathLength="1" d="M530 180H650Q665 180 665 165V81Q665 66 680 66H780" style="animation-delay:0s"/><rect class="b" x="780" y="38" width="360" height="56" rx="10" style="animation-delay:0s"/><text class="n" x="960" y="74" text-anchor="middle" style="animation-delay:0s">React and TypeScript</text>
+<path class="l" pathLength="1" d="M530 180H650Q665 180 665 165V157Q665 142 680 142H780" style="animation-delay:3s"/><rect class="b" x="780" y="114" width="360" height="56" rx="10" style="animation-delay:3s"/><text class="n" x="960" y="150" text-anchor="middle" style="animation-delay:3s">Ruby on Rails and GraphQL</text>
+<path class="l" pathLength="1" d="M530 180H650Q665 180 665 195V203Q665 218 680 218H780" style="animation-delay:6s"/><rect class="b" x="780" y="190" width="360" height="56" rx="10" style="animation-delay:6s"/><text class="n" x="960" y="226" text-anchor="middle" style="animation-delay:6s">Node.js and PostgreSQL</text>
+<path class="l" pathLength="1" d="M530 180H650Q665 180 665 195V279Q665 294 680 294H780" style="animation-delay:9s"/><rect class="b" x="780" y="266" width="360" height="56" rx="10" style="animation-delay:9s"/><text class="n" x="960" y="302" text-anchor="middle" style="animation-delay:9s">Claude and OpenAI APIs</text>
+</svg>
