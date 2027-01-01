@@ -1,5 +1,3 @@
-<a href="https://arhamj951.github.io/"><img src="banner.svg" width="100%" alt="Arham Jamshaid, full-stack developer: React and TypeScript, Ruby on Rails and GraphQL, Node.js and PostgreSQL, Claude and OpenAI APIs"></a>
-
 # Hi, I'm Arham 👋
 
 **Full-stack developer** in Lahore, Pakistan, with 4+ years of experience across React, TypeScript, Ruby on Rails, GraphQL and PostgreSQL.
@@ -14,12 +12,12 @@ Original apps I designed and wrote from scratch, with no employer or client code
 
 | Project | What it shows | Try it |
 |---|---|---|
-| [**Pathway Builder**](https://github.com/arhamj951/pathway-builder) | A flowchart editor with version history and side-by-side comparison, built on React Flow | [Open app](https://arhamj951.github.io/pathway-builder/) |
-| [**Publish Flow**](https://github.com/arhamj951/publish-flow) | A publishing workflow: review steps, sign-off, approvals tied to a version, and review reminders | [Open app](https://arhamj951.github.io/publish-flow/) |
-| [**Ask the Docs**](https://github.com/arhamj951/ask-the-docs) | Retrieval-augmented answers (RAG) from your own articles, with every citation checked in code | [Open app](https://arhamj951.github.io/ask-the-docs/) |
-| [**Quiz Maker**](https://github.com/arhamj951/quiz-maker) | AI-written quizzes where code checks that each supporting quote is really in the source | [Open app](https://arhamj951.github.io/quiz-maker/) |
-| [**Smart CSV Import**](https://github.com/arhamj951/smart-csv-import) | Messy spreadsheets cleaned up: rules match the columns first, AI second, and every row is validated | [Open app](https://arhamj951.github.io/smart-csv-import/) |
-| [**Release Notes Writer**](https://github.com/arhamj951/release-notes-writer) | Word-by-word document comparison, published with AI-written release notes | [Open app](https://arhamj951.github.io/release-notes-writer/) |
+| [**Pathway Builder**](https://github.com/arhamj951/pathway-builder) | A flowchart editor with version history and side-by-side comparison, built on React Flow | [Open&nbsp;app](https://arhamj951.github.io/pathway-builder/) |
+| [**Publish Flow**](https://github.com/arhamj951/publish-flow) | A publishing workflow: review steps, sign-off, approvals tied to a version, and review reminders | [Open&nbsp;app](https://arhamj951.github.io/publish-flow/) |
+| [**Ask the Docs**](https://github.com/arhamj951/ask-the-docs) | Retrieval-augmented answers (RAG) from your own articles, with every citation checked in code | [Open&nbsp;app](https://arhamj951.github.io/ask-the-docs/) |
+| [**Quiz Maker**](https://github.com/arhamj951/quiz-maker) | AI-written quizzes where code checks that each supporting quote is really in the source | [Open&nbsp;app](https://arhamj951.github.io/quiz-maker/) |
+| [**Smart CSV Import**](https://github.com/arhamj951/smart-csv-import) | Messy spreadsheets cleaned up: rules match the columns first, AI second, and every row is validated | [Open&nbsp;app](https://arhamj951.github.io/smart-csv-import/) |
+| [**Release Notes Writer**](https://github.com/arhamj951/release-notes-writer) | Word-by-word document comparison, published with AI-written release notes | [Open&nbsp;app](https://arhamj951.github.io/release-notes-writer/) |
 
 Also: [semantic-changelog](https://github.com/arhamj951/semantic-changelog), a TypeScript library that turns two versions of a document into a short changelog.
 
