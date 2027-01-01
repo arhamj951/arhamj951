@@ -1,41 +1,39 @@
 # Hi, I'm Arham 👋
 
-**Full-stack developer** in Lahore, Pakistan, with 4+ years of experience across React, TypeScript, Ruby on Rails, GraphQL and PostgreSQL.
+**Full-stack developer with 4+ years of experience in React, TypeScript, Ruby on Rails, GraphQL and PostgreSQL. I build software people depend on at work, and AI features they can check.**
 
-I build features end to end: the data model, the API, the interface and the tests. Right now I work on a US healthcare platform used by more than one million patients, where I've put AI features into production.
+I own features from the database to the interface, tests included. Right now that's on a healthcare platform used by more than one million patients, where my work includes AI that drafts quiz questions, writes release notes and turns raw spreadsheets into clean records for a person to review.
 
-**[See my portfolio](https://arhamj951.github.io/)** &nbsp; **[LinkedIn](https://linkedin.com/in/arham-jamshaid-595529261)** &nbsp; **[Email me](mailto:arhamj951@gmail.com)**
+**[See my work](https://arhamj951.github.io/)** &nbsp;&nbsp; **[Email me](mailto:arhamj951@gmail.com)** &nbsp;&nbsp; **[LinkedIn](https://linkedin.com/in/arham-jamshaid-595529261)**
 
-## Featured projects
+## What I've delivered
 
-Original apps I designed and wrote from scratch, with no employer or client code. Each one runs in your browser with no sign-up, and has tests.
+- **A quizzes and assignments product for clinicians.** Designed and built from the PostgreSQL data model and GraphQL API to the React interface.
+- **A page that went from 29 seconds to 0.03.** On the operations platform behind an online store I co-founded, we replaced a slow query with a single join, tested on 2,242 real orders. We also cut the data sync from 12 minutes to 1.
+- **A platform live in under six months.** I led the team behind a ticketing product from kickoff to production, with online payments, seat maps and door check-in.
+- **A full redesign of a visual workflow editor.** React on the front, GraphQL and Ruby on Rails behind it.
 
-| Project | What it shows | Try it |
+## Try something I built
+
+I designed and wrote these apps from scratch. They open in your browser with no sign-up, and the code and tests are public.
+
+| App | The problem it solves | |
 |---|---|---|
-| [**Pathway Builder**](https://github.com/arhamj951/pathway-builder) | A flowchart editor with version history and side-by-side comparison, built on React Flow | [Open&nbsp;app](https://arhamj951.github.io/pathway-builder/) |
-| [**Publish Flow**](https://github.com/arhamj951/publish-flow) | A publishing workflow: review steps, sign-off, approvals tied to a version, and review reminders | [Open&nbsp;app](https://arhamj951.github.io/publish-flow/) |
-| [**Ask the Docs**](https://github.com/arhamj951/ask-the-docs) | Retrieval-augmented answers (RAG) from your own articles, with every citation checked in code | [Open&nbsp;app](https://arhamj951.github.io/ask-the-docs/) |
-| [**Quiz Maker**](https://github.com/arhamj951/quiz-maker) | AI-written quizzes where code checks that each supporting quote is really in the source | [Open&nbsp;app](https://arhamj951.github.io/quiz-maker/) |
-| [**Smart CSV Import**](https://github.com/arhamj951/smart-csv-import) | Messy spreadsheets cleaned up: rules match the columns first, AI second, and every row is validated | [Open&nbsp;app](https://arhamj951.github.io/smart-csv-import/) |
-| [**Release Notes Writer**](https://github.com/arhamj951/release-notes-writer) | Word-by-word document comparison, published with AI-written release notes | [Open&nbsp;app](https://arhamj951.github.io/release-notes-writer/) |
+| **[Ask the Docs](https://arhamj951.github.io/ask-the-docs/)** | AI answers with no proof behind them. Here, each one comes from your own articles, with citations checked in code. If it isn't there, it says so. | [Code](https://github.com/arhamj951/ask-the-docs) |
+| **[Pathway Builder](https://arhamj951.github.io/pathway-builder/)** | Losing track of what changed in a complex flowchart. It keeps every version and compares any two side by side. | [Code](https://github.com/arhamj951/pathway-builder) |
+| **[Smart CSV Import](https://arhamj951.github.io/smart-csv-import/)** | Messy customer spreadsheets. Rules match the columns first, AI handles the rest, and every row is validated. | [Code](https://github.com/arhamj951/smart-csv-import) |
+| **[Publish Flow](https://arhamj951.github.io/publish-flow/)** | Content going live before the right person has signed off. | [Code](https://github.com/arhamj951/publish-flow) |
+| **[Quiz Maker](https://arhamj951.github.io/quiz-maker/)** | AI that makes things up. Every quiz answer needs a real quote from the source, and code checks it. | [Code](https://github.com/arhamj951/quiz-maker) |
+| **[Release Notes Writer](https://arhamj951.github.io/release-notes-writer/)** | Release notes nobody has time to write. It finds every change and drafts them. | [Code](https://github.com/arhamj951/release-notes-writer) |
 
-Also: [semantic-changelog](https://github.com/arhamj951/semantic-changelog), a TypeScript library that turns two versions of a document into a short changelog.
+## What I work with
 
-## What I've worked on
+**Frontend:** React, TypeScript, Next.js, React Native<br>
+**Backend:** Ruby on Rails, GraphQL, Node.js, PostgreSQL<br>
+**AI:** Claude and OpenAI APIs, retrieval (RAG), structured outputs
 
-- **Full-stack features:** a quizzes and assignments product, from the PostgreSQL data model and GraphQL API to the React interface.
-- **AI in production:** quiz generation, spreadsheet import with a human review step, and written release notes.
-- **Complex interfaces:** a full redesign of a visual workflow editor, and a publishing workflow with role-based approvals.
-- **Mobile:** a React Native app overhaul with a new design system and light and dark themes.
-- **Client websites:** a [Next.js site](https://maliklandscapeanddesigns.com/) that updates itself from the client's YouTube playlists.
+## Let's talk
 
-## Core stack
+I'm open to full-stack, frontend and backend roles. Tell me what you're building: [arhamj951@gmail.com](mailto:arhamj951@gmail.com)
 
-- **Frontend:** React, TypeScript, Next.js, React Native, React Flow, Apollo Client, Redux, Zustand, Tailwind CSS, MUI
-- **Backend:** Ruby on Rails, GraphQL, Node.js, Express, Hono
-- **Databases:** PostgreSQL, MongoDB, SQLite
-- **AI:** Claude and OpenAI APIs, retrieval (RAG), structured outputs
-
-## Get in touch
-
-I'm open to full-stack, frontend and backend developer roles. Email [arhamj951@gmail.com](mailto:arhamj951@gmail.com).
+Off the clock, it's The Witcher 3 and philosophy.
